@@ -9,6 +9,8 @@ cd objdir
 ../gcc-5.4.0/configure --prefix=$HOME/gcc-5.4.0 --enable-languages=c,c++,fortran --disable-nls --with-ld=/bin/ld --with-nm=/bin/nm --with-as=/usr/bin/as --disable-multilib
 make
 make install
+rm -rf ~/objdir
+rm -rf ~/gcc-5.4.0.tar.gz
 export PATH=$HOME/gcc-5.4.0/bin:$PATH
 export LD_LIBRARY_PATH=$HOME/gcc-5.4.0/lib:$HOME/gcc-5.4.0/lib64:$LD_LIBRARY_PATH
 ```
