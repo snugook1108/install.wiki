@@ -1,0 +1,14 @@
+```shell
+wget https://ftp.gnu.org/gnu/gcc/gcc-5.4.0/gcc-5.4.0.tar.gz
+tar xzf gcc-5.4.0.tar.gz
+cd gcc-5.4.0
+./contrib/download_prerequisites
+cd ..
+mkdir objdir
+cd objdir
+../gcc-5.4.0/configure --prefix=$HOME/gcc-5.4.0 --enable-languages=c,c++,fortran --disable-nls --with-ld=/bin/ld --with-nm=/bin/nm --with-as=/usr/bin/as --disable-multilib
+make
+make install
+export PATH=$HOME/gcc-5.4.0/bin:$PATH
+export LD_LIBRARY_PATH=$HOME/gcc-5.4.0/lib:$HOME/gcc-5.4.0/lib64:$LD_LIBRARY_PATH
+```
