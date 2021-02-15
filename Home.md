@@ -26,10 +26,12 @@ cd gcc-8.3.0
 cd ..
 mkdir objdir
 cd objdir
-../gcc-8.3.0/configure --prefix=$HOME/gcc-8.3.0\
- --enable-languages=c,c++,fortran --disable-nls \
---with-ld=/bin/ld --with-nm=/bin/nm \
---with-as=/usr/bin/as --disable-multilib 
+../gcc-8.3.0/configure --prefix=$HOME/gcc-8.3.0 \
+--disable-multilib \
+--enable-languages=c,c++,fortran,jit \
+--enable-checking=release \
+--enable-host-shared \
+--with-pic
 make
 make install
 rm -rf ~/objdir
