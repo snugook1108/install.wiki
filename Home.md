@@ -22,6 +22,10 @@ export LD_LIBRARY_PATH=$HOME/gcc-5.4.0/lib:$HOME/gcc-5.4.0/lib64:$LD_LIBRARY_PAT
 wget https://ftp.gnu.org/gnu/gcc/gcc-8.3.0/gcc-8.3.0.tar.gz
 tar xzf gcc-8.3.0.tar.gz
 cd gcc-8.3.0
+wget https://gcc.gnu.org/pub/gcc/infrastructure/gmp-6.1.0.tar.bz2
+wget https://gcc.gnu.org/pub/gcc/infrastructure/isl-0.18.tar.bz2
+wget https://gcc.gnu.org/pub/gcc/infrastructure/mpfr-3.1.4.tar.bz2
+wget https://gcc.gnu.org/pub/gcc/infrastructure/mpc-1.0.3.tar.gz
 ./contrib/download_prerequisites
 cd ..
 mkdir objdir
