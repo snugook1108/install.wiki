@@ -5,6 +5,8 @@ tar -xf mpich-3.3.tar.gz -C .
 cd mpich-3.3
 mkdir gcc-build
 cd gcc-build
+```
+```shell
 ../configure --prefix=$HOME/mpich-3.3-install \
 --enable-shared \
 --enable-sharedlibs=gcc \
@@ -30,7 +32,6 @@ make install
 ```
 
 ```shell
-
 export PATH=$HOME/mpich-3.3-install/bin:$PATH
 export C_INCLUDE_PATH=$HOME/mpich-3.3-install/include:$C_INCLUDE_PATH
 export CPLUS_INCLUDE_PATH=$HOME/mpich-3.3-install/include:$CPLUS_INCLUDE_PATH
