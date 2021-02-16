@@ -2,7 +2,7 @@
 wget https://ftp.gnu.org/gnu/gcc/gcc-5.4.0/gcc-5.4.0.tar.gz
 tar xzf gcc-5.4.0.tar.gz
 cd gcc-5.4.0
-wget ftp://gcc.gnu.org/pub/gcc/infrastructure/mpfr-2.4.2.tar.bz2
+wget https://ftp://gcc.gnu.org/pub/gcc/infrastructure/mpfr-2.4.2.tar.bz2
 ./contrib/download_prerequisites
 cd ..
 mkdir objdir
