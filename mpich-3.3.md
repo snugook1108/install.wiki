@@ -1,4 +1,7 @@
 ```shell
+cd mpich-3.3
+mkdir gcc-build
+cd gcc-build
 ../configure --prefix=$HOME/mpich-3.3-install \
 --enable-shared \
 --enable-sharedlibs=gcc \
