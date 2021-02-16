@@ -21,7 +21,7 @@ F77FLAGS=''
 ```shell
 make 
 make install
-```shell
+```
 
 ```shell
 
