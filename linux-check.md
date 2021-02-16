@@ -1,1 +1,3 @@
+```shell
 ps -u {USERNAME}
+```
