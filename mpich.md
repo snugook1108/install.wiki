@@ -1,6 +1,6 @@
 ```shell
-export PATH=/home/1ox/gcc-8.3.0/bin:$PATH
-export LD_LIBRARY_PATH=/home/1ox/gcc-8.3.0/lib64:/home/1ox/gcc-8.3.0/lib:/home/1ox/gcc-8.3.0/lib/gcc/x86_64-pc-linux-gnu/8.3.0:/home/1ox/gcc-8.3.0/libexec/gcc/x86_64-pc-linux-gnu/8.3.0:$LD_LIBRARY_PATH
+export PATH=$HOME/gcc-8.3.0/bin:$PATH
+export LD_LIBRARY_PATH=$HOME/gcc-8.3.0/lib64:$HOME/gcc-8.3.0/lib:/home/1ox/gcc-8.3.0/lib/gcc/x86_64-pc-linux-gnu/8.3.0:$HOME/gcc-8.3.0/libexec/gcc/x86_64-pc-linux-gnu/8.3.0:$LD_LIBRARY_PATH
 ```
 ```shell
 ../configure --prefix=$HOME/mpich-3.3-install \
@@ -24,10 +24,10 @@ F77FLAGS=''
 ```
 ```shell
 
-export PATH=/home/1ox/mpich-3.3-install/bin:$PATH
-export C_INCLUDE_PATH=/home/1ox/mpich-3.3-install/include:$C_INCLUDE_PATH
-export CPLUS_INCLUDE_PATH=/home/1ox/mpich-3.3-install/include:$CPLUS_INCLUDE_PATH
-export FPATH=/home/1ox/mpich-3.3-install/include:$FPATH
-export MANPATH=/home/1ox/mpich-3.3-install/share/man:$MANPATH
-export LD_LIBRARY_PATH=/home/1ox/mpich-3.3-install/lib:$LD_LIBRARY_PATH
+export PATH=$HOME/mpich-3.3-install/bin:$PATH
+export C_INCLUDE_PATH=$HOME/mpich-3.3-install/include:$C_INCLUDE_PATH
+export CPLUS_INCLUDE_PATH=$HOME/mpich-3.3-install/include:$CPLUS_INCLUDE_PATH
+export FPATH=$HOME/mpich-3.3-install/include:$FPATH
+export MANPATH=$HOME/mpich-3.3-install/share/man:$MANPATH
+export LD_LIBRARY_PATH=$HOME/mpich-3.3-install/lib:$LD_LIBRARY_PATH
 ```
