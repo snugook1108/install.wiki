@@ -8,9 +8,11 @@ cd ..
 mkdir objdir
 cd objdir
 ../gcc-5.4.0/configure --prefix=$HOME/gcc-5.4.0 \
- --enable-languages=c,c++,fortran --disable-nls \
---with-ld=/bin/ld --with-nm=/bin/nm \
---with-as=/usr/bin/as --disable-multilib 
+--disable-multilib \
+--enable-languages=c,c++,fortran,jit \
+--enable-checking=release \
+--enable-host-shared \
+--with-pic
 make
 make install
 rm -rf ~/objdir
