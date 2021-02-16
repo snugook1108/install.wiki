@@ -1,3 +1,3 @@
 ```shell
-ps -u {USERNAME}
+ps -u ${USERNAME}
 ```
