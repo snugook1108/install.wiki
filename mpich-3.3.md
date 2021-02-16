@@ -1,4 +1,7 @@
 ```shell
+mkdir mpich-3.3-install
+curl -L -O http://www.mpich.org/static/downloads/3.3/mpich-3.3.tar.gz
+tar -xf mpich-3.3.tar.gz -C .
 cd mpich-3.3
 mkdir gcc-build
 cd gcc-build
