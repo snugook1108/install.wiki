@@ -1,6 +1,6 @@
 ```shell
 export PATH=$HOME/gcc-8.3.0/bin:$PATH
-export LD_LIBRARY_PATH=$HOME/gcc-8.3.0/lib64:$HOME/gcc-8.3.0/lib:/home/1ox/gcc-8.3.0/lib/gcc/x86_64-pc-linux-gnu/8.3.0:$HOME/gcc-8.3.0/libexec/gcc/x86_64-pc-linux-gnu/8.3.0:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=$HOME/gcc-8.3.0/lib64:$HOME/gcc-8.3.0/lib:$HOME/gcc-8.3.0/lib/gcc/x86_64-pc-linux-gnu/8.3.0:$HOME/gcc-8.3.0/libexec/gcc/x86_64-pc-linux-gnu/8.3.0:$LD_LIBRARY_PATH
 ```
 ```shell
 ../configure --prefix=$HOME/mpich-3.3-install \
