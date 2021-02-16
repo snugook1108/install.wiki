@@ -1,8 +1,4 @@
 ```shell
-export PATH=$HOME/gcc-8.3.0/bin:$PATH
-export LD_LIBRARY_PATH=$HOME/gcc-8.3.0/lib64:$HOME/gcc-8.3.0/lib:$HOME/gcc-8.3.0/lib/gcc/x86_64-pc-linux-gnu/8.3.0:$HOME/gcc-8.3.0/libexec/gcc/x86_64-pc-linux-gnu/8.3.0:$LD_LIBRARY_PATH
-```
-```shell
 ../configure --prefix=$HOME/mpich-3.3-install \
 --enable-shared \
 --enable-sharedlibs=gcc \
@@ -22,6 +18,11 @@ FCFLAGS='' \
 F90FLAGS='' \
 F77FLAGS=''
 ```
+```shell
+make 
+make install
+```shell
+
 ```shell
 
 export PATH=$HOME/mpich-3.3-install/bin:$PATH
