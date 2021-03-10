@@ -13,5 +13,5 @@ curl -L -O https://github.com/xiaoyeli/superlu_dist/archive/v6.3.0.tar.gz
 curl -L -O https://gitlab.com/slepc/slepc/-/archive/v3.13.3/slepc-v3.13.3.tar.gz
 cd ..
 unset PETSC_DIR PETSC_ARCH
-./scripts/update_and_rebuild_petsc.sh --skip-submodule-update --with-packages-download-dir=~/moose/downloads
+./scripts/update_and_rebuild_petsc.sh --with-packages-download-dir=~/moose/downloads
 ```
