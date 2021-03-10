@@ -1,4 +1,8 @@
 ```
+conda deactivate
+export PETSC_DIR=$HOME/projects/mole/moose/petsc
+```
+```
 cd moose
 mkdir downloads
 cd downloads
@@ -14,7 +18,4 @@ curl -L -O https://gitlab.com/slepc/slepc/-/archive/v3.13.3/slepc-v3.13.3.tar.gz
 cd ..
 unset PETSC_DIR PETSC_ARCH
 ./scripts/update_and_rebuild_petsc.sh --with-packages-download-dir=~/moose/downloads
-```
-```
-export PETSC_DIR=$HOME/projects/mole/moose/petsc
 ```
