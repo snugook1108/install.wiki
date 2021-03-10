@@ -16,5 +16,5 @@ unset PETSC_DIR PETSC_ARCH
 ./scripts/update_and_rebuild_petsc.sh --with-packages-download-dir=~/moose/downloads
 ```
 ```
-export PETSC_DIR=$HOME/libs/petsc
+export PETSC_DIR=$HOME/projects/mole/moose/petsc
 ```
