@@ -11,4 +11,6 @@ curl -L -O https://bitbucket.org/petsc/pkg-mumps/get/v5.2.1-p2.tar.gz
 curl -L -O https://bitbucket.org/petsc/pkg-scalapack/get/v2.1.0-p1.tar.gz
 curl -L -O https://github.com/xiaoyeli/superlu_dist/archive/v6.3.0.tar.gz
 curl -L -O https://gitlab.com/slepc/slepc/-/archive/v3.13.3/slepc-v3.13.3.tar.gz
+cd ..
+./scripts/update_and_rebuild_petsc.sh --skip-submodule-update --with-packages-download-dir=~/moose/downloads
 ```
