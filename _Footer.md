@@ -1,4 +1,4 @@
-
+sudo service ssh --full-restart
 ```
 git clone https://github.com/idaholab/moose.git
 cd moose
