@@ -1,4 +1,6 @@
 sudo service ssh --full-restart
+
+find . -name '*.csv*' | xargs rm
 ```
 git clone https://github.com/idaholab/moose.git
 cd moose
